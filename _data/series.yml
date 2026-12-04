@@ -23,7 +23,7 @@
       intro: >-
         Most agent programmes start with a list of agents – and get stuck in pilots. These two parts
         explain why the better starting point is what the organisation must be able to do, and what
-        becomes scarce once agents make execution cheap. No prior knowledge needed.
+        counts once agents make execution cheap. No prior knowledge needed.
     - stage: What
       title: What changes
       parts: [3, 4, 5]
@@ -53,7 +53,7 @@
       minutes: 6
     - part: 2
       title: "Execution Gets Cheap: What Shifts Strategically"
-      teaser: What becomes scarce when agents make execution cheap – and what stays hard to copy.
+      teaser: What counts when agents make execution cheap – and what stays hard to copy.
       audience: executives and strategy
       minutes: 11
     - part: 3
