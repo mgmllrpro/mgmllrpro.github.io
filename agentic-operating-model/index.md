@@ -3,7 +3,7 @@ layout: series
 title: Agentic Operating Model
 series: agentic-operating-model
 description: >-
-  An article series on how organisations move from a human-only operating model
+  An article series on how organizations move from a human-only operating model
   to one in which people, agents, automation and systems share the work.
 tldr:
   - Agentic transformation starts with capabilities, not with a list of agents.

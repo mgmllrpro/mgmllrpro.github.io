@@ -8,7 +8,7 @@
 - id: agentic-operating-model
   title: "Agentic Operating Model"
   description: >-
-    How organisations move from a human-only operating model to one in which
+    How organizations move from a human-only operating model to one in which
     people, agents, automation and systems share the work – with accountability
     staying with people.
   url: /agentic-operating-model/
@@ -21,8 +21,8 @@
       title: Why it matters
       parts: [1, 2]
       intro: >-
-        Most agent programmes start with a list of agents – and get stuck in pilots. These two parts
-        explain why the better starting point is what the organisation must be able to do, and what
+        Most agent programs start with a list of agents – and get stuck in pilots. These two parts
+        explain why the better starting point is what the organization must be able to do, and what
         counts once agents make execution cheap. No prior knowledge needed.
     - stage: What
       title: What changes
@@ -30,21 +30,21 @@
       intro: |
         If you are starting here, three ideas from the first two parts are enough:
 
-        - Start from **capabilities** – what the organisation must reliably be able to do – not from a list of agents.
+        - Start from **capabilities** – what the organization must reliably be able to do – not from a list of agents.
         - When agents make execution cheap, the bottleneck moves to **decisions, assurance, knowledge and proof**.
         - Work is shared between **people, agents, automation and systems** – and accountability always stays with people.
 
-        These three parts show how work is redesigned, how the organisation is built around it, and how autonomy is earned.
+        These three parts show how work is redesigned, how the organization is built around it, and how autonomy is earned.
     - stage: How
       title: How it works
       parts: [6, 7]
       intro: |
         These two parts turn the model into architecture and platform. The terms you need:
 
-        - **Capability and outcome** – an ability the organisation needs in many processes, and the result it delivers in each case.
+        - **Capability and outcome** – an ability the organization needs in many processes, and the result it delivers in each case.
         - **Seven decisions** – every step of today's work is kept, reinterpreted, automated, given to an agent or a person, eliminated, or turned into evidence.
         - **Autonomy levels** – set per action, from *inform* to *supervised autonomy*, and earned with evidence.
-        - **Evidence-by-design** – proof created while the work happens, not assembled afterwards.
+        - **Evidence-by-design** – proof created while the work happens, not assembled afterward.
   parts:
     - part: 1
       title: "Which Agents Should We Build? Why It's the Wrong Question"
@@ -62,9 +62,9 @@
       audience: operations and process owners
       minutes: 12
     - part: 4
-      title: "The Model and the People: Six Building Blocks, and Agents in the Organisation"
+      title: "The Model and the People: Six Building Blocks, and Agents in the Organization"
       teaser: The six building blocks of the model, and agents integrated like employees without being employees.
-      audience: organisation and HR
+      audience: organization and HR
       minutes: 10
     - part: 5
       title: "Autonomy Is Earned: Governance, Controls and Regulation as a Design Input"
