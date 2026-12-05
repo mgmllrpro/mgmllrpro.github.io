@@ -678,15 +678,27 @@ img
   }
 }
 
-/* Light variant for articles: the chalkboard header image follows directly, so the box stays light */
+/* Light variant for articles: it follows the chalkboard header image, so the box stays light.
+   The accent is a straight bar inside the box; a thick left border would bend into the rounded corners. */
 
 .tldr--light
 {
   background: var(--surface);
   color: var(--ink);
   border: 1px solid var(--line);
-  border-left: 4px solid var(--chalk);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.tldr--light::before
+{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 20px;
+  bottom: 20px;
+  width: 4px;
+  border-radius: 0 3px 3px 0;
+  background: var(--chalk);
 }
 
 .tldr--light .tldr-label
@@ -715,14 +727,6 @@ img
 {
   border-top-color: var(--line);
   color: var(--muted);
-}
-
-@media (prefers-color-scheme: dark)
-{
-  .tldr--light
-  {
-    border-left-color: var(--chalk);
-  }
 }
 
 /* ---------- Series table of contents ---------- */
