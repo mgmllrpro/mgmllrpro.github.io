@@ -8,7 +8,7 @@ description: >-
 tldr:
   - Models are available to everyone. What makes agents reliable in your organization is your own knowledge.
   - "Agent-ready knowledge is more than data: terms, approved rules with their purpose, sources with a clear rank, and cases."
-  - Most of it already exists, hidden in people's heads, lived processes and code. Getting it out, checked and approved, is the real work.
+  - Most of it already exists, hidden in people's heads, lived processes and code. Getting it out, checking it and approving it is the real work.
   - Knowledge ages. Owners, validity dates and a register keep it right, and keep every agent that relies on it up to date.
   - Platforms make curated knowledge available. Curating it stays with the organization.
 tldr_meta: Five parts · 51 minutes in total
