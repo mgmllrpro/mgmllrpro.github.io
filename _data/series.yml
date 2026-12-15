@@ -133,7 +133,7 @@
       title: "More Than Data: Why the Basics Are Not Obvious"
       teaser: Why agents need knowledge, not just data, and why even the basics have to be spelled out.
       audience: executives and business leaders
-      minutes: 7
+      minutes: 8
     - part: 2
       title: "Intention and Authority: What Agents Need Beyond Context"
       teaser: "What an agent needs beyond information: the purpose behind a rule and a clear answer to which source counts."
@@ -153,7 +153,7 @@
       title: "The Knowledge Layer on Microsoft: What to Build, and What Stays Your Work"
       teaser: What the platform provides, what you configure and what stays your work.
       audience: enterprise architects and platform teams
-      minutes: 13
+      minutes: 14
 
 - id: cyber-resilience
   title: "Cyber Resilience"
