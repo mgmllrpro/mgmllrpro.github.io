@@ -545,6 +545,22 @@ img
   text-align: left;
 }
 
+.post-content thead th
+{
+  background: var(--surface);
+  border-bottom: 2px solid var(--muted);
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark)
+{
+  .post-content th,
+  .post-content td
+  {
+    border-bottom-color: #4a525b;
+  }
+}
+
 .post-content hr
 {
   margin: 2.5em 0;
