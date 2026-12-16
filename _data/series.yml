@@ -96,6 +96,65 @@
       teaser: How roles change when agents join the team – from case handler to agent owner.
       url: /agentic-operating-model/personas/
 
+- id: building-agent-ready-knowledge
+  title: "Building Agent-Ready Knowledge"
+  description: >-
+    How organizations build the knowledge agents can rely on – more than data,
+    approved, with a clear rank for every source – and how to keep it right.
+  url: /building-agent-ready-knowledge/
+  visible: false
+  sections:
+    - stage: Why
+      title: Why knowledge decides
+      parts: [1]
+      intro: >-
+        No prior knowledge needed. This part explains why the same model works in one
+        organization and fails in another.
+    - stage: What
+      title: What makes knowledge agent-ready
+      parts: [2]
+      intro: >-
+        If you are starting here, one idea from part 1 is enough: knowledge is everything a
+        decision can rely on, and agents only know what someone has made explicit.
+    - stage: How
+      title: How to build it and keep it right
+      parts: [3, 4]
+      intro: >-
+        These two parts are the practical guide. Part 3 can be read on its own; it starts
+        with a short summary of the first two.
+    - stage: On Microsoft
+      title: How it looks on one platform
+      parts: [5]
+      intro: >-
+        Parts 1 to 4 do not depend on any product. This part shows the same knowledge layer
+        on Microsoft's platform. It is more technical than the others.
+  parts:
+    - part: 1
+      title: "More Than Data: Why the Basics Are Not Obvious"
+      teaser: Why agents need knowledge, not just data, and why even the basics have to be spelled out.
+      audience: executives and business leaders
+      minutes: 8
+    - part: 2
+      title: "Intention and Authority: What Agents Need Beyond Context"
+      teaser: "What an agent needs beyond information: the purpose behind a rule and a clear answer to which source counts."
+      audience: business leaders and enterprise architects
+      minutes: 10
+    - part: 3
+      title: "From Hidden to Agent-Ready: Building the Knowledge, Step by Step"
+      teaser: "The practical guide: a shared foundation, what each task adds, who pays, and the building blocks."
+      audience: business units and enterprise architects
+      minutes: 14
+    - part: 4
+      title: "Keeping Knowledge Right: Ownership, Validity and Change"
+      teaser: Owners, validity dates, authority labels, corrections from daily work and the register.
+      audience: knowledge owners and governance
+      minutes: 14
+    - part: 5
+      title: "The Knowledge Layer on Microsoft: What to Build, and What Stays Your Work"
+      teaser: What the platform provides, what you configure and what stays your work.
+      audience: enterprise architects and platform teams
+      minutes: 20
+
 - id: cyber-resilience
   title: "Cyber Resilience"
   description: >-
