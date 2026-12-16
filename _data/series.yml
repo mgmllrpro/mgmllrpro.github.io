@@ -153,7 +153,7 @@
       title: "The Knowledge Layer on Microsoft: What to Build, and What Stays Your Work"
       teaser: What the platform provides, what you configure and what stays your work.
       audience: enterprise architects and platform teams
-      minutes: 14
+      minutes: 16
 
 - id: cyber-resilience
   title: "Cyber Resilience"
