@@ -21,3 +21,5 @@ Read the parts in order for the full argument, or start with the section that ma
 >
 > Part 1 opens with a short recap of why agents need your knowledge and what counts as knowledge. The series explains both in parts 2 and 4. If you have read them, you can skim that section and start at "The basics are not obvious". Parts 2 to 4 cover new ground: intention, the order of authority, how to build the knowledge and how to keep it right. Part 5 picks up where "Knowledge on the platform" in part 8 of the series ends.
 {: .callout}
+
+**Toolkit.** Three sample prompts and three templates for the work in part 3, with a short guide to the standards you will meet. [Open the toolkit](/building-agent-ready-knowledge/toolkit/).
